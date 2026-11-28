@@ -36,8 +36,6 @@
   <h1>Privacy Policy</h1>
   <p><strong>Last updated:</strong> March 22, 2022</p>
 
-  <p><strong>Provider:</strong> Photo Editor Perfect Corp</p>
-
   <section>
     <p>
       Protecting your privacy is important to us. This Privacy Policy explains how we collect, use, store, and share your personal information. Please read this policy carefully before using our services.
