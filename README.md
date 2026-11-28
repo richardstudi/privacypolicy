@@ -35,7 +35,7 @@
 <body>
   <h1>Privacy Policy</h1>
   <p><strong>Last updated:</strong> March 22, 2022</p>
-  <p><strong>App:</strong> Hairstyle Changer - HairStyle & HairColor Pro</p>
+
   <p><strong>Provider:</strong> Photo Editor Perfect Corp</p>
 
   <section>
