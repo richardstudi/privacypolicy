@@ -162,7 +162,7 @@
     <h2>10. Contact Us</h2>
 
     <p>
-        If you have any questions about this Privacy Policy
+        If you have any questions about this Privacy Policy 
         or how information is handled, please contact us:
     </p>
 
