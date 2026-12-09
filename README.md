@@ -56,8 +56,8 @@
 
     <p><strong>Developer:</strong> Richard Studios DE</p>
 
-    <p><strong>Application covered by this policy</p>
-
+    <p><strong>Application covered by this policy:</strong>
+    Cheap Electric Scooter</p>
 
     <p><strong>Last updated:</strong> December 9, 2026</p>
 
@@ -162,7 +162,7 @@
     <h2>10. Contact Us</h2>
 
     <p>
-        If you have any questions about this Privacy Policy 
+        If you have any questions about this Privacy Policy
         or how information is handled, please contact us:
     </p>
 
