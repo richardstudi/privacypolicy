@@ -1,157 +1,184 @@
 
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      max-width: 800px;
-      margin: 2rem auto;
-      padding: 1rem;
-      background-color: #f9f9f9;
-      color: #333;
-    }
-    h1, h2 {
-      color: #2c3e50;
-    }
-    a {
-      color: #0066cc;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    ul {
-      margin-left: 1.2rem;
-    }
-    section {
-      margin-bottom: 2rem;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Privacy Policy</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 8px;
+        }
+
+        h1, h2 {
+            color: #222;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        a {
+            color: #0066cc;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 14px;
+        }
+    </style>
 </head>
+
 <body>
-  <h1>Privacy Policy Richard Studios DE </h1>
-  <p><strong>Last updated:</strong> March 22, 2022</p>
 
-  <section>
+<div class="container">
+
+    <h1>Privacy Policy</h1>
+
+    <p><strong>Developer:</strong> Richard Studios DE</p>
+
+    <p><strong>Application covered by this policy:</strong>
+    Cheap Electric Scooter</p>
+
+    <p><strong>Last updated:</strong> December 9, 2026</p>
+
+    <h2>1. Introduction</h2>
+
     <p>
-      Protecting your privacy is important to us. This Privacy Policy explains how we collect, use, store, and share your personal information. Please read this policy carefully before using our services.
+        Richard Studios DE ("we", "our", or "us") respects your privacy.
+        This Privacy Policy explains how information may be collected,
+        used, and protected when you use our application.
     </p>
-    <p>This Privacy Policy includes the following sections:</p>
-    <ol>
-      <li>Information we collect and use</li>
-      <li>Protection Information Security</li>
-      <li>Share Your Personal Information</li>
-      <li>Transfer your personal information</li>
-      <li>How we Publicly disclose your personal information</li>
-      <li>Your Rights</li>
-      <li>Children’s Privacy</li>
-      <li>Changes to this policy</li>
-      <li>Governing Law</li>
-      <li>Contact Us</li>
-    </ol>
-  </section>
 
-  <section>
-    <h2>1. Information we collect and use</h2>
-    <p>We only upload photos temporarily for AI processing, which are deleted after 1 hour. Other editing features do not collect or store photos.</p>
+    <h2>2. Information We Collect</h2>
+
+    <p>
+        Depending on how you use the application, certain information
+        may be collected automatically or provided voluntarily.
+        This may include technical information such as device type,
+        operating system, application version, and diagnostic data.
+    </p>
+
+    <p>
+        We do not intentionally collect personal information unless
+        it is necessary for the operation of the application or
+        voluntarily provided by the user.
+    </p>
+
+    <h2>3. How We Use Information</h2>
+
+    <p>Information may be used to:</p>
 
     <ul>
-      <li><strong>Storage permission:</strong> Required for saving edited media. We don’t access, delete, or modify your existing media.</li>
-      <li><strong>Camera and Photos:</strong> Needed for editing features. Only accessed with your consent.</li>
-      <li><strong>Face recognition:</strong> Used for applying effects. We do not store or share your images.</li>
-      <li><strong>Third-party analytics:</strong> Tools like Firebase, Flurry track anonymized usage data to improve our app.</li>
-      <li><strong>Advertising:</strong> Ad networks like Admob or Facebook may show personalized ads.</li>
+        <li>Provide and maintain the application.</li>
+        <li>Improve application performance and functionality.</li>
+        <li>Identify and fix technical issues.</li>
+        <li>Understand how users interact with the application.</li>
+        <li>Display advertisements, if applicable.</li>
     </ul>
-  </section>
 
-  <section>
-    <h2>2. Protection Information Security</h2>
-    <p>We take reasonable measures to protect your information, including encryption where applicable. However, we cannot guarantee 100% security due to internet limitations.</p>
-  </section>
+    <h2>4. Third-Party Services</h2>
 
-  <section>
-    <h2>3. Share Your Personal Information</h2>
-    <p>We only share your data with your consent, or where legally required (e.g., by courts or law enforcement).</p>
-  </section>
+    <p>
+        Our application may use third-party services that collect
+        information to provide analytics, advertising, or technical
+        support.
+    </p>
 
-  <section>
-    <h2>4. Transfer your personal information</h2>
-    <p>Your data may be transferred in case of business transactions (e.g., mergers, acquisitions), but not sold or shared otherwise.</p>
-  </section>
+    <p>
+        These services may process information according to their
+        own privacy policies. We encourage users to review the
+        privacy policies of any third-party services used by the app.
+    </p>
 
-  <section>
-    <h2>5. How we Publicly disclose your personal information</h2>
-    <p>Disclosure only happens with your explicit consent or when required by law.</p>
-  </section>
+    <h2>5. Advertising and Analytics</h2>
 
-  <section>
-    <h2>6. Your Rights</h2>
-    <ul>
-      <li>Revoke permissions (camera, storage)</li>
-      <li>Delete your personal data via device settings</li>
-      <li>Request access, correction, or deletion of your data</li>
-      <li>Withdraw consent anytime</li>
-    </ul>
-  </section>
+    <p>
+        If advertising or analytics services are integrated into
+        the application, those providers may collect certain device
+        information and usage data in accordance with their own
+        privacy policies.
+    </p>
 
-  <section>
-    <h2>7. Children’s Privacy</h2>
-    <p>Our app is not intended for children under 13. We do not knowingly collect information from them. Contact us if you believe we did.</p>
-  </section>
+    <h2>6. Data Security</h2>
 
-  <section>
-    <h2>8. Changes to this policy</h2>
-    <p>We may update this Privacy Policy but will not reduce your rights without consent. Updates will be posted here.</p>
-  </section>
+    <p>
+        We take reasonable measures to protect information against
+        unauthorized access, alteration, disclosure, or destruction.
+        However, no method of electronic storage or transmission
+        is completely secure.
+    </p>
 
-  <section>
-    <h2>9. Governing Law</h2>
-    <h3>For EU and UK residents</h3>
-    <ul>
-      <li>Right to access, correct, or delete your data</li>
-      <li>Right to restrict processing if no legal basis exists</li>
-    </ul>
-    <h3>For California residents</h3>
-    <ul>
-      <li>Right to know what data we collect and how we use it</li>
-      <li>Right to opt-out of data sharing/selling (we don’t sell)</li>
-      <li>Limit ad personalization via device settings</li>
-    </ul>
-  </section>
+    <h2>7. Children's Privacy</h2>
 
-  <section>
+    <p>
+        Our application is not intended to knowingly collect
+        personal information from children. If we become aware
+        that personal information has been collected from a child
+        without appropriate consent, we will take reasonable steps
+        to address the situation.
+    </p>
+
+    <h2>8. Your Privacy Rights</h2>
+
+    <p>
+        Depending on your location, you may have rights regarding
+        your personal information, including the right to request
+        access, correction, or deletion of your data.
+    </p>
+
+    <p>
+        To make a privacy-related request, please contact us using
+        the email address below.
+    </p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+
+    <p>
+        We may update this Privacy Policy from time to time.
+        Any changes will be published on this page, together
+        with an updated revision date.
+    </p>
+
     <h2>10. Contact Us</h2>
-    <p>If you have any questions, please contact us at: <a href="mailto:richardprau2@gmail.com">richardprau2@gmail.com</a></p>
-  </section>
 
-  <section>
-    <h2>Third-Party Policies</h2>
-    <h3>Advertisement platforms</h3>
-    <ul>
-      <li><a href="https://policies.google.com/privacy" target="_blank">Admob</a></li>
-      <li><a href="https://www.facebook.com/about/privacy" target="_blank">Facebook</a></li>
-      <li><a href="https://www.mopub.com/en/legal/privacy" target="_blank">MoPub</a></li>
-      <li><a href="https://www.inmobi.com/privacy-policy" target="_blank">Inmobi</a></li>
-      <li><a href="https://www.a4g.com/privacy" target="_blank">A4G</a></li>
-      <li><a href="https://www.smaato.com/privacy/" target="_blank">Smaato</a></li>
-      <li><a href="https://www.applovin.com/privacy/" target="_blank">Applovin</a></li>
-    </ul>
+    <p>
+        If you have any questions about this Privacy Policy
+        or how information is handled, please contact us:
+    </p>
 
-    <h3>Analytics platforms</h3>
-    <ul>
-      <li><a href="https://www.google.com/analytics/terms/us.html/" target="_blank">Google Analytics</a></li>
-      <li><a href="https://firebase.google.com/terms/" target="_blank">Firebase</a></li>
-      <li><a href="https://legal.yahoo.com/us/en/yahoo/privacy/index.htm" target="_blank">Flurry</a></li>
-    </ul>
+    <p>
+        <strong>Developer:</strong> Richard Studios DE<br>
+        <strong>Email:</strong>
+        <a href="mailto:richardprau2@gmail.com">
+            richardprau2@gmail.com
+        </a>
+    </p>
 
-    <h3>Service platforms</h3>
-    <ul>
-      <li><a href="https://www.faceplusplus.com.cn/privacy-policy/" target="_blank">Face++</a></li>
-    </ul>
-  </section>
+    <footer>
+        <p>© 2026 Richard Studios DE. All rights reserved.</p>
+    </footer>
+
+</div>
+
 </body>
 </html>
