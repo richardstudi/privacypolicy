@@ -56,8 +56,8 @@
 
     <p><strong>Developer:</strong> Richard Studios DE</p>
 
-    <p><strong>Application covered by this policy:</strong>
-    Cheap Electric Scooter</p>
+    <p><strong>Application covered by this policy</p>
+
 
     <p><strong>Last updated:</strong> December 9, 2026</p>
 
