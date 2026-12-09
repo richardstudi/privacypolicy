@@ -33,7 +33,7 @@
   </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
+  <h1>Privacy Policy Richard Studios DE </h1>
   <p><strong>Last updated:</strong> March 22, 2022</p>
 
   <section>
